@@ -1,0 +1,12 @@
+{
+  "generado": "ejemplo publico sanitizado",
+  "misiones": [
+    {
+      "id": "M-01",
+      "descripcion": "Mision de ejemplo",
+      "tamano": "S",
+      "estado": "completada",
+      "checkpoint": "Reemplazar assets/cola.json localmente antes de compilar una version personal"
+    }
+  ]
+}
