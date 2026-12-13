@@ -1,0 +1,1721 @@
+{
+  "autor": "Lucas Mateo Tabares Franco",
+  "fecha_de_corte": "2026-12-10",
+  "total_libros": 115,
+  "con_doi_verificado": 115,
+  "fuente": "Catálogo web lucasmateo.cloud (src/lib/books.ts y src/lib/zenodo-libros.ts, copia 2026-12-10)",
+  "web": "https://lucasmateo.cloud",
+  "libros": [
+    {
+      "id": "platano",
+      "titulo": "Plátano y banano — El cultivo científico de las musáceas en el trópico",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 685,
+      "doi": "10.5281/zenodo.24721328",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24721328",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "cafe-1",
+      "titulo": "El cultivo científico del café — La caficultura del mundo desde la montaña colombiana",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 1153,
+      "doi": "10.5281/zenodo.24720542",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24720542",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "aguacate",
+      "titulo": "Aguacate Hass en el trópico de montaña: fundamentos científicos y manejo",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 486,
+      "doi": "10.5281/zenodo.24719608",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24719608",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "cacao",
+      "titulo": "El cultivo científico del cacao en América tropical — Sistemas agroforestales, nutrición y calidad",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 406,
+      "doi": "10.5281/zenodo.24719968",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24719968",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "lima",
+      "titulo": "Lima ácida Tahití (Citrus latifolia) — Fundamentos científicos y manejo",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 544,
+      "doi": "10.5281/zenodo.24721656",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24721656",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "materia-organica",
+      "titulo": "Materia orgánica y carbono del suelo tropical — El ciclo completo: entradas, fracciones, medición y manejo por cultivo",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo, pilar 4 · Obra completa",
+      "paginas": 887,
+      "doi": "10.5281/zenodo.24403355",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24403355",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "nutricion",
+      "titulo": "Nutrición vegetal — Fisiología de cada elemento",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Nutrición vegetal",
+      "serie": "Nutrición vegetal, Libro 1 · Comprender",
+      "paginas": 556,
+      "doi": "10.5281/zenodo.24401125",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24401125",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "nutricion-practica",
+      "titulo": "Nutrición vegetal práctica — Análisis de suelos y foliar, los fertilizantes producto por producto y el cálculo de la dosis",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Nutrición vegetal",
+      "serie": "Nutrición vegetal, Libro 2 · Decidir",
+      "paginas": 617,
+      "doi": "10.5281/zenodo.24712875",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24712875",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "nutricion-aplicada",
+      "titulo": "Nutrición aplicada — Programas por cultivo y etapa fenológica",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Nutrición vegetal",
+      "serie": "Nutrición vegetal, Libro 3 · Aplicar",
+      "paginas": 609,
+      "doi": "10.5281/zenodo.24714465",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24714465",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "pastos",
+      "titulo": "Pastos y forrajes — Establecimiento, manejo, medición y cálculo de la carga",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 593,
+      "doi": "10.5281/zenodo.24711635",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24711635",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "ph",
+      "titulo": "Regulación del pH y encalado de suelos tropicales — Diagnóstico de la acidez, cálculo de la cal y corrección del aluminio: el suelo ácido que vuelve a producir",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo, pilar 3",
+      "paginas": 651,
+      "doi": "10.5281/zenodo.24713030",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24713030",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "humus",
+      "titulo": "Ácidos húmicos y sustancias húmicas — Ciencia, producción y uso responsable en la agricultura tropical",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo, pilar 2",
+      "paginas": 504,
+      "doi": "10.5281/zenodo.24703631",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24703631",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "microbiologia",
+      "titulo": "Microbiología del suelo y endomicrobiología de las plantas — Nutrición y sanidad vegetal desde la vida invisible",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo, pilar 1",
+      "paginas": 529,
+      "doi": "10.5281/zenodo.24712529",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24712529",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "endoterapia",
+      "titulo": "Endoterapia vegetal — Inyección al tronco y aplicación intravascular en frutales, palmas y arbolado: fundamentos, productos, protocolos por cultivo y regulación en Colombia",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 203,
+      "doi": "10.5281/zenodo.24714268",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24714268",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "desarrollo-rural",
+      "titulo": "Desarrollo rural con números — Formulación, evaluación y financiación de proyectos agropecuarios y rurales",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 249,
+      "doi": "10.5281/zenodo.24719217",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24719217",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "fisiologia-altas-densidades",
+      "titulo": "La fisiología vegetal de las altas densidades — Cuántas plantas por hectárea: la densidad, la geometría de siembra y el rendimiento medido en café y en los cultivos tropicales",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal y densidades de siembra",
+      "paginas": 540,
+      "doi": "10.5281/zenodo.24716995",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24716995",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "internet-cosas",
+      "titulo": "El internet de las cosas en la agricultura — Sensores, automatización y energía en la finca: equipo profesional y alternativa de bajo costo, función por función, con precisión medida y precios fechados",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 622,
+      "doi": "10.5281/zenodo.24403624",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24403624",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "poda",
+      "titulo": "La fisiología vegetal de la poda en frutales tropicales — Aguacate 'Hass' y 'Lorena', naranja, lima ácida Tahití y café: la ciencia del corte, de la herida al rebrote",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal",
+      "paginas": 639,
+      "doi": "10.5281/zenodo.24716653",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24716653",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "pesticidas",
+      "titulo": "La ciencia de la aplicación de pesticidas — Del tanque a la hoja: calibración, boquillas, deriva y cobertura para que cada gota cuente, para aplicadores y técnicos de cultivos tropicales",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 672,
+      "doi": "10.5281/zenodo.24713403",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24713403",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "planta-avisa",
+      "titulo": "La planta avisa — Pronóstico de cosecha, KPI y decisiones: la analítica de la finca",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 459,
+      "doi": "10.5281/zenodo.24403993",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24403993",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "vivero",
+      "titulo": "La ciencia del vivero sin tierra — Sustratos, pellets prensados y producción de plántulas en el trópico",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 495,
+      "doi": "10.5281/zenodo.24404075",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24404075",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "insumos-liquidos",
+      "titulo": "Insumos líquidos fabricados en finca — Biofermentos, caldos y extractos hechos en el taller de la finca: formulación, equipos y control de calidad para producir sin depender de la tienda",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 1120,
+      "doi": "10.5281/zenodo.24715496",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24715496",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "lulo",
+      "titulo": "El cultivo científico del lulo en América tropical — Solanum quitoense Lam.: origen, manejo, sanidad y mercados de la naranjilla",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 411,
+      "doi": "10.5281/zenodo.24722983",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24722983",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "agua",
+      "titulo": "El agua en la agricultura tropical — Suelo, riego y drenaje, para la agricultura tropical del mundo",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 511,
+      "doi": "10.5281/zenodo.24717728",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24717728",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "maracuya",
+      "titulo": "El cultivo científico del maracuyá en el trópico — Pasifloras de fruto para la agricultura tropical del mundo: maracuyá amarillo, gulupa, granadilla y curuba",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 712,
+      "doi": "10.5281/zenodo.24723319",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24723319",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "poscosecha",
+      "titulo": "Poscosecha y calidad en cultivos tropicales — Fisiología, beneficio, cadena de frío y pérdidas en las cadenas tropicales del mundo",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 555,
+      "doi": "10.5281/zenodo.24404559",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24404559",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "maiz",
+      "titulo": "El cultivo científico del maíz en el trópico — Fundamentos, manejo y sistemas de producción para la agricultura tropical del mundo",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 552,
+      "doi": "10.5281/zenodo.24722240",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24722240",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "naranja",
+      "titulo": "El cultivo científico de la naranja y los cítricos dulces en el trópico — Naranja, mandarina y tangelo: variedades, patrones, nutrición y defensa frente al HLB",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 601,
+      "doi": "10.5281/zenodo.24721884",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24721884",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "manejo-pastos",
+      "titulo": "Manejo de pastos y forrajes — La gestión del potrero: establecer, gestionar, medir y calcular cuánta tierra necesita cada animal",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 668,
+      "doi": "10.5281/zenodo.24711914",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24711914",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "planes-fertilizacion",
+      "titulo": "Planes de fertilización por cultivo — Segunda edición ampliada: los programas completos para veintiséis cultivos tropicales: la dosis por etapa derivada del análisis de suelo, las tablas de ajuste, el muestreo y la capa de insumos fabricados en finca",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Nutrición vegetal",
+      "serie": "Nutrición vegetal",
+      "paginas": 1518,
+      "doi": "10.5281/zenodo.24711359",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24711359",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "diagnostico-agronomico",
+      "titulo": "El diagnóstico agronómico en la agricultura tropical — Plagas, enfermedades y desórdenes: reconocer, distinguir y decidir",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 937,
+      "doi": "10.5281/zenodo.24714733",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24714733",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "manejo-integrado",
+      "titulo": "Manejo integrado de plagas y enfermedades en los cultivos tropicales — El sistema completo de decisión: prevenir, monitorear, decidir y actuar, con el químico como último recurso",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 1266,
+      "doi": "10.5281/zenodo.24715001",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24715001",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "tomate",
+      "titulo": "El cultivo científico del tomate en el trópico — Invernadero y campo abierto: la planta, el clima, la nutrición y la sanidad para producir tomate todo el año",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 611,
+      "doi": "10.5281/zenodo.24722622",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24722622",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "mango",
+      "titulo": "El cultivo científico del mango en el trópico — La planta, el manejo, la sanidad y la cosecha, para la agricultura tropical del mundo",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 507,
+      "doi": "10.5281/zenodo.24723957",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24723957",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "frijol",
+      "titulo": "El cultivo científico del fríjol en el trópico — Phaseolus vulgaris, arbustivo y voluble, y las leguminosas de grano tropicales",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 654,
+      "doi": "10.5281/zenodo.24724472",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24724472",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "bioestimulantes",
+      "titulo": "Los bioestimulantes en la agricultura — Qué son, cómo actúan y qué evidencia hay: algas, melaza, aminoácidos, quitosano, silicio, extractos vegetales, sustancias húmicas y bioestimulantes microbianos en cultivos tropicales",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal",
+      "paginas": 809,
+      "doi": "10.5281/zenodo.24717428",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24717428",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "fertirriego",
+      "titulo": "Fertirriego — La fertilización a través del riego como sistema completo: solución nutritiva, inyección, cálculo, programación por etapa y fertirriego por cultivo tropical",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 953,
+      "doi": "10.5281/zenodo.24714006",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24714006",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "fermentaciones",
+      "titulo": "Las fermentaciones en la agricultura tropical: biofermentos, ensilajes y microorganismos que producen por usted",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 1032,
+      "doi": "10.5281/zenodo.24405509",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24405509",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "micotoxinas",
+      "titulo": "Micotoxinas en los cultivos tropicales — Que ningún lote se pierda en puerto: las cinco toxinas que mandan (aflatoxinas, ocratoxina A, fumonisinas, zearalenona y tricotecenos), el muestreo que las revela, los límites de Codex, la Unión Europea, Estados Unidos, Brasil, Mercosur y Colombia, y la prevención de la finca al producto, para productores, técnicos y exportadores de maíz, maní, cacao y café",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 647,
+      "doi": "10.5281/zenodo.24713714",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24713714",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "berries",
+      "titulo": "Las berries en el trópico — Fresa, mora de Castilla, frambuesa, arándano y la uchuva andina en el trópico: fisiología sin invierno, sistemas de producción de altura y de costa, cosecha y mercados",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 597,
+      "doi": "10.5281/zenodo.24724912",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24724912",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "costos-finanzas",
+      "titulo": "Costos y finanzas de la finca tropical — Cuánto cuesta producir cada cultivo, a qué precio vender sin perder y las plantillas para calcularlo en su propia finca",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 435,
+      "doi": "10.5281/zenodo.24718860",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24718860",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "agua-pequena-escala",
+      "titulo": "Agua en pequeña escala: goteo, fertirriego y cosecha de agua para que el productor pequeño no pierda su cosecha en El Niño",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 367,
+      "doi": "10.5281/zenodo.24718277",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24718277",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "reguladores-crecimiento",
+      "titulo": "Reguladores de crecimiento — Hormonas vegetales y reguladores comerciales para decidir qué aplicar, cuánto y cuándo en sus cultivos",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal",
+      "paginas": 913,
+      "doi": "10.5281/zenodo.24715285",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24715285",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "suelos-acidos",
+      "titulo": "Suelos ácidos: el aluminio que frena sus cultivos — diagnosticarlo sin error, encalar con números y decidir entre corregir o convivir en el trópico colombiano",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 446,
+      "doi": "10.5281/zenodo.24713227",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24713227",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "keyline",
+      "titulo": "Keyline en la montaña: leer su ladera, repartir el agua hacia los filos secos y guardarla en el suelo — el sistema de Yeomans traducido, sin tractor, para el caficultor colombiano de finca pequeña",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 519,
+      "doi": "10.5281/zenodo.24716324",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24716324",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "el-riego-tecnico",
+      "titulo": "El riego técnico — El proceso completo, de la lámina a la nutrición: variables, fases, medición y acompañamiento para productores y técnicos de cultivos tropicales",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 543,
+      "doi": "10.5281/zenodo.24425849",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24425849",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-red-subterranea",
+      "titulo": "La red subterránea: micorrizas, lombrices y fauna del suelo trabajando para sus cultivos — medir, alimentar y manejar la vida del suelo, para el productor y el técnico de la finca tropical",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 869,
+      "doi": "10.5281/zenodo.24718600",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24718600",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "granadilla",
+      "titulo": "Granadilla después del Fusarium: cómo volver a producir la fruta de exportación con material limpio, injerto y suelo vivo — manual completo para el productor andino",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 435,
+      "doi": "10.5281/zenodo.24516506",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24516506",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "limon",
+      "titulo": "El limón común y el mandarino: decidir la especie, la zona y el sistema para producir limón en Colombia con el HLB presente y la cuenta clara",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 120,
+      "doi": "10.5281/zenodo.24519493",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24519493",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "bioinsumos",
+      "titulo": "Bioinsumos con evidencia: cómo saber si de verdad funcionan, en qué concentración viable, cómo registrarlos ante el ICA y cómo producirlos como negocio en Colombia",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 530,
+      "doi": "10.5281/zenodo.24520562",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24520562",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "guanabana",
+      "titulo": "Guanábana que sí paga: el cultivo científico de la guanábana en el trópico",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 411,
+      "doi": "10.5281/zenodo.24528033",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24528033",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "ganaderia",
+      "titulo": "Ganadería bovina tropical medida: producción, reproducción, sanidad y cuentas para que su hato de carne y leche rinda en números",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 280,
+      "doi": "10.5281/zenodo.24532719",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24532719",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "de-la-cosecha-al-embarque",
+      "titulo": "De la cosecha al embarque — Poscosecha operativa de los cultivos tropicales: protocolos por cultivo, umbrales de calidad y pérdidas medidas por eslabón, con el volumen completo de exportación del aguacate Hass, para productores, técnicos y exportadores",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 63,
+      "doi": "10.5281/zenodo.24716030",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24716030",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "hidroponia-cafe-y-cacao",
+      "titulo": "Hidroponía café y cacao — El cultivo sin suelo donde la evidencia lo sostiene: vivero y almácigo con protocolos medidos, sistemas, solución nutritiva y fertilización automatizada, costos por metro cuadrado y el caso de estudio para beneficiarios y la provisión continua, para productores, técnicos y formuladores de proyectos",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 107,
+      "doi": "10.5281/zenodo.24715834",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24715834",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "microbiologia-aplicada-cultivos-tropicales",
+      "titulo": "Microbiología aplicada a los cultivos tropicales — Fermentaciones, biocontrol y biofertilizantes con la evidencia medida, cultivo por cultivo",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 70,
+      "doi": "10.5281/zenodo.24451842",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24451842",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "apicultura-productiva",
+      "titulo": "Apicultura productiva: miel, polen, propóleo y abejas sin aguijón para montar un apiario que paga, medido colmena a colmena en la finca colombiana",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 438,
+      "doi": "10.5281/zenodo.24458187",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24458187",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "microbiologia-de-la-miel",
+      "titulo": "La vida invisible de la miel — Microbiología de la miel: microflora, maduración y fermentación con levaduras osmófilas, esporas y seguridad microbiológica, mieles de meliponas y actividad antimicrobiana del propóleo, con las mediciones de Colombia, para apicultores, meliponicultores, técnicos y responsables de inocuidad",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 228,
+      "doi": "10.5281/zenodo.24460192",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24460192",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "el-intestino-que-cultiva",
+      "titulo": "El intestino que cultiva — Microbiología de los tractos intestinales de los insectos de los cultivos tropicales: la broca del café que detoxifica la cafeína con sus bacterias, la digestión simbiótica de la celulosa en termitas, pasadores y chisas, los simbiontes intestinales de abejas, meliponas y moscas de la fruta, y la paratransgénesis, con las mediciones de Colombia y América Latina, para entomólogos, agrónomos, apicultores y técnicos de cultivos tropicales",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 208,
+      "doi": "10.5281/zenodo.24461772",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24461772",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "hormigas-arrieras",
+      "titulo": "Hormigas arrieras: la biología, el mundo secreto bajo tierra y en los troncos, y la agricultura del hongo de Atta y Acromyrmex: su papel en el ecosistema y su afectación medida a los cultivos tropicales",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 527,
+      "doi": "10.5281/zenodo.24711231",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24711231",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "cafe-robusta",
+      "titulo": "Café robusta en Colombia: sembrar o no sembrar canephora en tierras bajas — clones legales, regiones que sí dan, costos en pesos y comprador real antes de plantar la primera mata",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 197,
+      "doi": "10.5281/zenodo.24545426",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24545426",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "polinizadores",
+      "titulo": "Polinizadores y abejas en la agricultura tropical",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 443,
+      "doi": "10.5281/zenodo.24554056",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24554056",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "beneficio-del-cafe",
+      "titulo": "La microbiología del beneficio del café",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 325,
+      "doi": "10.5281/zenodo.24558929",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24558929",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "nuevos-frentes-del-cafe",
+      "titulo": "Los nuevos frentes del café",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 447,
+      "doi": "10.5281/zenodo.24571809",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24571809",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "cafe-premium-baja-altitud",
+      "titulo": "Café premium en baja altitud",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 259,
+      "doi": "10.5281/zenodo.24566278",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24566278",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "planta-bajo-estres",
+      "titulo": "La planta bajo estrés — Fisiología del estrés en los cultivos tropicales",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal",
+      "paginas": 619,
+      "doi": "10.5281/zenodo.24586139",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24586139",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "medir-para-decidir",
+      "titulo": "Medir para decidir — Método general de medición en la finca tropical: elección de variable, muestreo, calibración, error conocido, registros y umbrales propios",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 191,
+      "doi": "10.5281/zenodo.24614262",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24614262",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "penicillium-como-fabrica",
+      "titulo": "Penicillium como fábrica — Metabolitos, enzimas, ácidos orgánicos, quesos madurados y control estricto de micotoxinas, de la escala industrial a la pequeña escala",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 164,
+      "doi": "10.5281/zenodo.24619152",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24619152",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "inocuidad-microbiologica-de-alimentos",
+      "titulo": "Inocuidad microbiológica de alimentos en el trópico: patógenos, límites normativos, muestreo, puntos de control y eficacia verificada de la finca a la mesa",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 218,
+      "doi": "10.5281/zenodo.24725510",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24725510",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "biotecnologia-microbiana-aplicada",
+      "titulo": "Biotecnología microbiana aplicada: fermentaciones, biorreactores, mejora de cepas, producción de metabolitos y enzimas a escala, y aplicaciones industriales y ambientales",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 203,
+      "doi": "10.5281/zenodo.24631458",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24631458",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "manejo-ecologico-del-suelo",
+      "titulo": "Manejo ecológico del suelo en la agricultura tropical: materia orgánica, estructura, coberturas, rotaciones, enmiendas y biología manejable del suelo",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 213,
+      "doi": "10.5281/zenodo.24636769",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24636769",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "micorrizas-especializadas",
+      "titulo": "Micorrizas especializadas en el trópico: biología de la simbiosis, intercambio fósforo–carbono, inoculantes locales y comerciales, y evidencia real por cultivo",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 220,
+      "doi": "10.5281/zenodo.24640481",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24640481",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "microbiologia-del-agua",
+      "titulo": "Microbiología del agua en la finca tropical: calidad microbiológica para riego y consumo, biopelículas en tuberías y tanques, patógenos hídricos, tratamientos y límites normativos vigentes",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 223,
+      "doi": "10.5281/zenodo.24645806",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24645806",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "el-volumen-de-la-rizosfera",
+      "titulo": "El volumen de la rizósfera: cuánto suelo gobierna la raíz, exudados y costo de carbono, ensamblaje microbiano e ingeniería práctica de la zona radical en el trópico",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 217,
+      "doi": "10.5281/zenodo.24652648",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24652648",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "galleria-mellonella-y-biorremediacion",
+      "titulo": "Galleria mellonella y biorremediación: degradación de ceras y plásticos, debate enzimas–microbiota, bioseguridad apícola y tasas medidas de descontaminación",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 196,
+      "doi": "10.5281/zenodo.24658334",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24658334",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "inteligencia-artificial-en-la-academia",
+      "titulo": "Inteligencia artificial en la academia: escritura científica, búsqueda y síntesis de literatura, revisión por pares, docencia, integridad y detección con evidencia verificada",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 222,
+      "doi": "10.5281/zenodo.24664406",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24664406",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "orellana",
+      "titulo": "Producción de setas orellana: el cultivo de Pleurotus como sistema productivo en el trópico",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 403,
+      "doi": "10.5281/zenodo.24509055",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24509055",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "shiitake",
+      "titulo": "El cultivo del shiitake: la producción de Lentinula edodes en madera — troncos y bloques de aserrín — como sistema productivo para el trópico de altura: biología, inoculación, fructificación por oleadas, poscosecha y empresa",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 259,
+      "doi": "10.5281/zenodo.24509535",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24509535",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "analisis-de-suelo",
+      "titulo": "Del análisis de suelo al plan de fertilización: diagnóstico, encalado, cálculo, aplicación y rentabilidad en la agricultura tropical",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Juan Carlos Velásquez Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Nutrición vegetal",
+      "serie": "Nutrición vegetal",
+      "paginas": 299,
+      "doi": "10.5281/zenodo.24496455",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24496455",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "pina",
+      "titulo": "El cultivo científico de la piña en el trópico: suelo, semilla, nutrición y la inducción floral con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 152,
+      "doi": "10.5281/zenodo.24725003",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24725003",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "ecologia-quimica",
+      "titulo": "Ecología química e inmunidad de la planta: metabolitos de defensa, señalización jasmonato–salicilato, interacciones planta–herbívoro–enemigo natural y aplicaciones con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 307,
+      "doi": "10.5281/zenodo.24681949",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24681949",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "papa",
+      "titulo": "El cultivo científico de la papa en el trópico de altura: suelo, semilla sana, nutrición y sanidad con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 139,
+      "doi": "10.5281/zenodo.24714551",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24714551",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "estadistica-esencial",
+      "titulo": "Estadística esencial con inteligencia artificial para experimentar en microbiología y agronomía: diseño experimental desde cero, réplicas verdaderas y potencia, conteos microbianos, ANOVA y lectura crítica del cálculo de la IA",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 192,
+      "doi": "10.5281/zenodo.24667283",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24667283",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "estadistica-avanzada",
+      "titulo": "Estadística avanzada con inteligencia artificial para experimentar en microbiología y agronomía: parcelas divididas y modelos mixtos, modelos generalizados para conteos y proporciones, curvas dosis–respuesta y de crecimiento microbiano, superficies de respuesta y diseños de mezclas, datos de secuenciación y metagenómica, y auditoría del análisis asistido por IA",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 197,
+      "doi": "10.5281/zenodo.24677456",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24677456",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "salud-del-suelo",
+      "titulo": "Salud del suelo sin laboratorio: cromatografía de Pfeiffer, harinas de roca y remineralización, e indicadores de campo que sí predicen",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Suelo",
+      "serie": "Suelo",
+      "paginas": 337,
+      "doi": "10.5281/zenodo.24689291",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24689291",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "trofobiosis",
+      "titulo": "Trofobiosis sometida a evidencia: nutrición mineral, disbiosis y sanidad vegetal — qué está medido, qué es plausible y qué sigue siendo hipótesis",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 180,
+      "doi": "10.5281/zenodo.24696688",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24696688",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "malezas",
+      "titulo": "Malezas en los cultivos tropicales: identificación, biología y manejo integrado que sí funciona",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 109,
+      "doi": "10.5281/zenodo.24749915",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24749915",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-del-cafe",
+      "titulo": "La cuenta del café: costos y finanzas del cafetal colombiano, renglón por renglón y carga por carga",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 85,
+      "doi": "10.5281/zenodo.24725550",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24725550",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-del-platano",
+      "titulo": "La cuenta del plátano y el banano: costos y finanzas de las musáceas colombianas, racimo por racimo y caja por caja",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 203,
+      "doi": "10.5281/zenodo.24730126",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24730126",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-del-aguacate",
+      "titulo": "La cuenta del aguacate: costos y finanzas del Hass colombiano, kilo por kilo y contenedor por contenedor",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 275,
+      "doi": "10.5281/zenodo.24733592",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24733592",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-del-cacao",
+      "titulo": "La cuenta del cacao: costos y finanzas del cacaotal campesino y agroforestal colombiano, mazorca por mazorca y kilo por kilo",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 317,
+      "doi": "10.5281/zenodo.24736269",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24736269",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "cana-panelera",
+      "titulo": "El cultivo científico de la caña panelera en el trópico: suelo, semilla, nutrición y trapiche con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 200,
+      "doi": "10.5281/zenodo.24717189",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24717189",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "arroz",
+      "titulo": "El cultivo científico del arroz en el trópico: suelo, semilla, nutrición y agua con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 207,
+      "doi": "10.5281/zenodo.24720293",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24720293",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "yuca",
+      "titulo": "El cultivo científico de la yuca en el trópico: suelo, semilla, nutrición y la estaca sana con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 260,
+      "doi": "10.5281/zenodo.24735528",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24735528",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "banano",
+      "titulo": "El cultivo científico del banano en el trópico: suelo, hijuelo sano, nutrición y sanidad con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 219,
+      "doi": "10.5281/zenodo.24737583",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24737583",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "mecanizacion",
+      "titulo": "Mecanización agrícola para la finca tropical: selección, calibración, costos y mantenimiento",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 136,
+      "doi": "10.5281/zenodo.24742469",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24742469",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "fitomejoramiento",
+      "titulo": "Fitomejoramiento y genética aplicada para el agrónomo de campo: elegir, evaluar y multiplicar el material vegetal",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 72,
+      "doi": "10.5281/zenodo.24749300",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24749300",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "certificaciones",
+      "titulo": "Certificaciones y buenas prácticas agrícolas: el pasaporte de la finca a los mercados que pagan",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 83,
+      "doi": "10.5281/zenodo.24757424",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24757424",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-de-la-naranja",
+      "titulo": "La cuenta de la naranja: costos y finanzas de los cítricos y la naranja en el trópico, renglón por renglón y kilo por kilo",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 84,
+      "doi": "10.5281/zenodo.24765054",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24765054",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-del-mango",
+      "titulo": "La cuenta del mango: costos y finanzas del mango en el trópico, renglón por renglón y kilo por kilo",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 97,
+      "doi": "10.5281/zenodo.24761315",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24761315",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-de-la-granadilla",
+      "titulo": "Costos y finanzas de la granadilla",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 41,
+      "doi": "10.5281/zenodo.24783567",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24783567",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-de-la-lima-tahiti",
+      "titulo": "Costos y finanzas de la Lima ácida Tahití",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 54,
+      "doi": "10.5281/zenodo.24779490",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24779490",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "variedades-del-mango",
+      "titulo": "Las variedades del mango en el trópico: origen, domesticación, germoplasma y la elección de la variedad",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 76,
+      "doi": "10.5281/zenodo.24788170",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24788170",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "floracion-y-cuajado-del-mango",
+      "titulo": "La floración y el cuajado del mango en el trópico: inducción, polinización y retención con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 99,
+      "doi": "10.5281/zenodo.24797264",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24797264",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "suelo-y-nutricion-del-mango",
+      "titulo": "El suelo y la nutrición del mango en el trópico: el elemento, el síntoma y el reparto, con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 101,
+      "doi": "10.5281/zenodo.24902248",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24902248",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-del-pasto-y-el-hato",
+      "titulo": "La cuenta del pasto y el hato: costos y finanzas de la ganadería bovina colombiana, litro por litro y kilo por kilo",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 296,
+      "doi": "10.5281/zenodo.24891563",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24891563",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "produccion-de-biogas-en-caneca",
+      "titulo": "Producción de biogás en caneca para la finca: Del estiércol, la pulpa de café y los residuos de fruta a la electricidad",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Tecnología agrícola",
+      "serie": "Tecnología agrícola",
+      "paginas": 236,
+      "doi": "10.5281/zenodo.24972625",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24972625",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-fisiologia-de-la-hoja",
+      "titulo": "La fisiología de la hoja — Fotosíntesis, transpiración y la hoja como sensor en los cultivos tropicales",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal",
+      "paginas": 131,
+      "doi": "10.5281/zenodo.24882006",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24882006",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-fisiologia-del-fruto",
+      "titulo": "La fisiología del fruto — Desarrollo, llenado y maduración en planta en los cultivos tropicales",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal",
+      "paginas": 144,
+      "doi": "10.5281/zenodo.24883041",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24883041",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-fisiologia-de-la-raiz",
+      "titulo": "La fisiología de la raíz — Arquitectura, absorción y señales raíz–parte aérea en los cultivos tropicales",
+      "autores": [
+        "Julián Andrés Jaramillo Ospina",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Fisiología vegetal",
+      "serie": "Fisiología vegetal",
+      "paginas": 144,
+      "doi": "10.5281/zenodo.24913046",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24913046",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-de-la-mora",
+      "titulo": "La cuenta de la mora: costos y finanzas de la mora de Castilla campesina y las berries de altura colombianas, canastilla por canastilla y kilo por kilo",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 179,
+      "doi": "10.5281/zenodo.24914318",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24914318",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "la-cuenta-del-maiz",
+      "titulo": "La cuenta del maíz: costos y finanzas del maíz tecnificado y el tradicional campesino en Colombia, tonelada por tonelada y hectárea por hectárea",
+      "autores": [
+        "Juan Carlos Velásquez Franco",
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 183,
+      "doi": "10.5281/zenodo.24914422",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24914422",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "el-hlb-y-la-sanidad-de-los-citricos",
+      "titulo": "El HLB y la sanidad de los cítricos en el trópico: greening, psílido y defensa con evidencia medida",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Sanidad vegetal",
+      "serie": "Sanidad vegetal",
+      "paginas": 58,
+      "doi": "10.5281/zenodo.24914611",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24914611",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "plantain-and-banana",
+      "titulo": "Plantain and Banana — The Scientific Cultivation of Musaceae in the Tropics",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 417,
+      "doi": "10.5281/zenodo.24931739",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24931739",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "costs-and-finance-of-the-tropical-farm",
+      "titulo": "Costs and Finance of the Tropical Farm — How Much It Costs to Produce Each Crop, at What Price to Sell Without Losing, and the Templates to Calculate It on Your Own Farm",
+      "autores": [
+        "Lucas Mateo Tabares Franco"
+      ],
+      "tema": "Negocios rurales",
+      "serie": "Negocios rurales",
+      "paginas": 294,
+      "doi": "10.5281/zenodo.24930259",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24930259",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    },
+    {
+      "id": "the-scientific-cultivation-of-coffee",
+      "titulo": "The Scientific Cultivation of Coffee — The World's Coffee Growing from the Colombian Mountains",
+      "autores": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "tema": "Cultivos",
+      "serie": "Cultivos",
+      "paginas": 737,
+      "doi": "10.5281/zenodo.24932899",
+      "enlace_zenodo": "https://doi.org/10.5281/zenodo.24932899",
+      "enlace_web": "https://lucasmateo.cloud",
+      "estado": "depositado en Zenodo"
+    }
+  ]
+}
