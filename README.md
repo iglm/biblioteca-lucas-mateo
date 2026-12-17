@@ -1,21 +1,23 @@
 # Biblioteca Lucas Mateo (Android)
 
-Aplicacion Android de Lucas Mateo Tabares Franco para consultar su catalogo publico de libros y una foto fechada de su cola de misiones, sin depender de Play Store.
+**Idiomas / Languages:** [Español](README.md) · [English](README.en.md) · [中文（简体）](README.zh-CN.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md)
 
-## Que hace
+Aplicación Android de Lucas Mateo Tabares Franco para consultar su catálogo público de libros y una foto fechada de su cola de misiones, sin depender de Play Store.
 
-- Catalogo en vivo desde GitHub (`iglm/lucas-mateo-books-catalog`) con respaldo embebido de 115 libros si no hay conexion.
-- Buscador en tiempo real por titulo, tema, DOI o mision.
+## Qué hace
+
+- Catálogo en vivo desde GitHub (`iglm/lucas-mateo-books-catalog`) con respaldo embebido de 115 libros si no hay conexión.
+- Buscador en tiempo real por título, tema, DOI o misión.
 - Ficha de detalle por libro y apertura segura en Zenodo / doi.org.
-- Pestana Cola con foto fechada de misiones (no es tiempo real).
-- Botones Recargar catalogo y lucasmateo.cloud.
+- Pestaña Cola con foto fechada de misiones (no es tiempo real).
+- Botones Recargar catálogo y lucasmateo.cloud.
 - Solo permiso `INTERNET`; `minSdk 26`, `targetSdk 35`, paquete `cloud.lucasmateo.companion`.
 
 ## Estado
 
-Version 2.3 (`versionCode 5`), confirmada funcionando en el celular de Lucas el 2026-12-13. APK de esa version: 78760 bytes, sha256 `f0020883f501041b00d4c0105c969635e487bb35a38980febce4b5dead4ce942`.
+Versión 2.3 (`versionCode 5`), confirmada funcionando en el celular de Lucas el 2026-12-13. APK de esa versión: 78760 bytes, sha256 `f0020883f501041b00d4c0105c969635e487bb35a38980febce4b5dead4ce942`.
 
-Las versiones 2.0 a 2.2 se cerraban al abrir. La causa raiz y la leccion completa estan en [docs/errores-y-lecciones.md](docs/errores-y-lecciones.md) y en el repo hermano `metodo-creacion-apps`.
+Las versiones 2.0 a 2.2 se cerraban al abrir. La causa raíz y la lección completa están en [docs/errores-y-lecciones.md](docs/errores-y-lecciones.md) y en el repo hermano `metodo-creacion-apps`.
 
 ## Estructura
 
@@ -41,7 +43,7 @@ export KS_PASS='tu-clave' KEY_PASS='tu-clave'
 
 ## Privacidad
 
-Este repo publico no contiene la foto real de la cola, claves de firma ni datos personales. `assets/cola.json` es un ejemplo; la version personal se genera localmente antes de compilar.
+Este repo público no contiene la foto real de la cola, claves de firma ni datos personales. `assets/cola.json` es un ejemplo; la versión personal se genera localmente antes de compilar.
 
 ## Autor y licencia
 
@@ -62,21 +64,4 @@ Este proyecto es gratuito y de código abierto bajo su licencia, y seguirá sié
 - **TRX (red Tron / TRC20; depósito mínimo >0,99 TRX):** `TT3zts896npdPcZgv8wTtJRQV7TJzSxaxv`
 
 Usa únicamente la red indicada para cada activo; enviar por otra red puede causar la pérdida de los fondos.
-</details>
-
-<!-- donaciones-lucas-mateo -->
-## Support this project
-
-This project is free and open source under its license, and it will stay that way. If you find it useful and want to support the work of Lucas Mateo Tabares Franco, you may make a voluntary donation. Donating is not required to use it, does not buy features or support, and does not change the license.
-
-- **Binance Pay ID (Binance UID):** `73300140`
-
-<details>
-<summary>Cryptocurrency donation</summary>
-
-- **USDT (BEP20 / BNB Smart Chain network):** `0x21a82b85832c9bd69f09481ade36322aff25d125`
-- **BTC (Bitcoin network):** `16QGQmpUQBnkSLtwcQQk8oYvLP9Er6EJQT`
-- **TRX (Tron / TRC20 network; minimum deposit >0.99 TRX):** `TT3zts896npdPcZgv8wTtJRQV7TJzSxaxv`
-
-Use only the network shown for each asset; sending on another network may cause loss of funds.
 </details>
