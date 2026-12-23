@@ -49,6 +49,49 @@ export KS_PASS='tu-clave' KEY_PASS='tu-clave'
 
 Lucas Mateo Tabares Franco। MIT लाइसेंस।
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ रिपॉज़िटरी का दृश्य मानचित्र
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![Top language](https://img.shields.io/github/languages/top/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+यह मानचित्र केवल वही सारांशित करता है जो रिपॉज़िटरी में आज सचमुच है: ट्री में 44 फ़ाइलें, मुख्य भाषा Java और लाइसेंस MIT। ऊपर के बैज GitHub के गतिशील बैज हैं (अंतिम कमिट, आकार और भाषा), हाथ से लिखे आंकड़े नहीं; रिपॉज़िटरी बदले तो बैज अपने आप बदलता है।
+
+### एक नज़र में आर्किटेक्चर और प्रवाह
+
+```mermaid
+flowchart LR
+  U["उपयोगकर्ता"]
+  CA["पुस्तक कैटलॉग"]
+  S["खोज और विवरण"]
+  Q["मिशन कतार (दिनांकित स्नैपशॉट)"]
+  A["प्रमाण सहित उत्तर"]
+  U --> S
+  S --> CA
+  CA --> A
+  U --> Q
+```
+
+| आप क्या चाहते हैं | कहाँ है | कैसे उपयोग करें / प्रवेश करें |
+|---|---|---|
+| `AndroidManifest.xml` | [`AndroidManifest.xml`](AndroidManifest.xml) | लिंक किया फ़ोल्डर या फ़ाइल खोलें और उसके README या गाइड का पालन करें। |
+| संसाधन और आइकन (assets/) | [`assets/`](assets/) | लिंक किया फ़ोल्डर या फ़ाइल खोलें और उसके README या गाइड का पालन करें। |
+| `build.sh` | [`build.sh`](build.sh) | लिंक किया फ़ोल्डर या फ़ाइल खोलें और उसके README या गाइड का पालन करें। |
+| दस्तावेज़ (docs/) | [`docs/`](docs/) | लिंक किया फ़ोल्डर या फ़ाइल खोलें और उसके README या गाइड का पालन करें। |
+| पुस्तक कैटलॉग | [`res/`](res/) | लिंक किया फ़ोल्डर या फ़ाइल खोलें और उसके README या गाइड का पालन करें। |
+| स्रोत कोड | [`src/`](src/) | लिंक किया फ़ोल्डर या फ़ाइल खोलें और उसके README या गाइड का पालन करें। |
+
+### वास्तविक रूप, प्लेटफ़ॉर्म और संस्करण
+
+| रूप / प्लेटफ़ॉर्म | कहाँ है | ईमानदार टिप्पणी |
+|---|---|---|
+| Android (Java puro, sin Gradle) | [src/](src/) | इस README के ऊपर के खंडों में चरण-दर-चरण विवरण है। |
+| Compilar con build.sh | [build.sh](build.sh) | इस README के ऊपर के खंडों में चरण-दर-चरण विवरण है। |
+
+लेखक: **Lucas Mateo Tabares Franco** · लाइसेंस MIT · रिपॉज़िटरी: [`iglm/biblioteca-lucas-mateo`](https://github.com/iglm/biblioteca-lucas-mateo)
+
 <!-- donaciones-lucas-mateo -->
 ## इस परियोजना का समर्थन करें
 

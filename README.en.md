@@ -49,6 +49,49 @@ This public repo does not contain the real queue snapshot, signing keys or perso
 
 Lucas Mateo Tabares Franco. MIT license.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Visual map of the repository
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![Top language](https://img.shields.io/github/languages/top/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+This map summarises only what the repository really contains today: 44 files in the tree, main language Java and MIT licence. The badges above are dynamic GitHub badges (last commit, size and language), not hand-written figures; if the repo changes, the badge changes by itself.
+
+### Architecture and flow at a glance
+
+```mermaid
+flowchart LR
+  U["User"]
+  CA["Book catalog"]
+  S["Search and detail view"]
+  Q["Mission queue (dated snapshot)"]
+  A["Answer with evidence"]
+  U --> S
+  S --> CA
+  CA --> A
+  U --> Q
+```
+
+| What you want | Where it is | How to use it / get in |
+|---|---|---|
+| `AndroidManifest.xml` | [`AndroidManifest.xml`](AndroidManifest.xml) | Open the linked folder or file and follow its own README or guide. |
+| Resources and icons (assets/) | [`assets/`](assets/) | Open the linked folder or file and follow its own README or guide. |
+| `build.sh` | [`build.sh`](build.sh) | Open the linked folder or file and follow its own README or guide. |
+| Documentation (docs/) | [`docs/`](docs/) | Open the linked folder or file and follow its own README or guide. |
+| Book catalog | [`res/`](res/) | Open the linked folder or file and follow its own README or guide. |
+| Source code | [`src/`](src/) | Open the linked folder or file and follow its own README or guide. |
+
+### Real forms, platforms and versions
+
+| Form / platform | Where it is | Honest note |
+|---|---|---|
+| Android (Java puro, sin Gradle) | [src/](src/) | Step-by-step detail in the sections above in this README. |
+| Compilar con build.sh | [build.sh](build.sh) | Step-by-step detail in the sections above in this README. |
+
+Author: **Lucas Mateo Tabares Franco** · MIT licence · Repository: [`iglm/biblioteca-lucas-mateo`](https://github.com/iglm/biblioteca-lucas-mateo)
+
 <!-- donaciones-lucas-mateo -->
 ## Support this project
 

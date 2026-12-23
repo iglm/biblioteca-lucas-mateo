@@ -49,6 +49,49 @@ export KS_PASS='tu-clave' KEY_PASS='tu-clave'
 
 Lucas Mateo Tabares Franco. Лицензия MIT.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Визуальная карта репозитория
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![Top language](https://img.shields.io/github/languages/top/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+Эта карта суммирует только то, что репозиторий действительно содержит сегодня: 44 файлов в дереве, основной язык Java и лицензию MIT. Значки выше — динамические значки GitHub (последний коммит, размер и язык), а не цифры, написанные вручную; если репозиторий изменится, значок изменится сам.
+
+### Архитектура и поток одним взглядом
+
+```mermaid
+flowchart LR
+  U["Пользователь"]
+  CA["Каталог книг"]
+  S["Поиск и карточка"]
+  Q["Очередь миссий (датированный снимок)"]
+  A["Ответ с доказательствами"]
+  U --> S
+  S --> CA
+  CA --> A
+  U --> Q
+```
+
+| Что вы ищете | Где это | Как пользоваться / войти |
+|---|---|---|
+| `AndroidManifest.xml` | [`AndroidManifest.xml`](AndroidManifest.xml) | Откройте связанную папку или файл и следуйте его README или руководству. |
+| Ресурсы и иконки (assets/) | [`assets/`](assets/) | Откройте связанную папку или файл и следуйте его README или руководству. |
+| `build.sh` | [`build.sh`](build.sh) | Откройте связанную папку или файл и следуйте его README или руководству. |
+| Документация (docs/) | [`docs/`](docs/) | Откройте связанную папку или файл и следуйте его README или руководству. |
+| Каталог книг | [`res/`](res/) | Откройте связанную папку или файл и следуйте его README или руководству. |
+| Исходный код | [`src/`](src/) | Откройте связанную папку или файл и следуйте его README или руководству. |
+
+### Реальные формы, платформы и версии
+
+| Форма / платформа | Где это | Честная заметка |
+|---|---|---|
+| Android (Java puro, sin Gradle) | [src/](src/) | Пошаговые подробности — в разделах выше этого README. |
+| Compilar con build.sh | [build.sh](build.sh) | Пошаговые подробности — в разделах выше этого README. |
+
+Автор: **Lucas Mateo Tabares Franco** · Лицензия MIT · Репозиторий: [`iglm/biblioteca-lucas-mateo`](https://github.com/iglm/biblioteca-lucas-mateo)
+
 <!-- donaciones-lucas-mateo -->
 ## Поддержать этот проект
 

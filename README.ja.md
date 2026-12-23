@@ -49,6 +49,49 @@ export KS_PASS='tu-clave' KEY_PASS='tu-clave'
 
 Lucas Mateo Tabares Franco。MIT ライセンス。
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ リポジトリのビジュアルマップ
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![Top language](https://img.shields.io/github/languages/top/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+このマップは、リポジトリが今日実際に含むものだけをまとめます：ツリー内の 44 ファイル、主言語 Java、ライセンス MIT。上のバッジはGitHubの動的バッジ（最終コミット、サイズ、言語）で、手書きの数字ではありません。リポジトリが変わればバッジも自動で変わります。
+
+### アーキテクチャと流れの概要
+
+```mermaid
+flowchart LR
+  U["ユーザー"]
+  CA["書籍カタログ"]
+  S["検索と詳細画面"]
+  Q["ミッションキュー（日付付きスナップショット）"]
+  A["証拠付きの回答"]
+  U --> S
+  S --> CA
+  CA --> A
+  U --> Q
+```
+
+| 探しているもの | どこにあるか | 使い方／入り方 |
+|---|---|---|
+| `AndroidManifest.xml` | [`AndroidManifest.xml`](AndroidManifest.xml) | リンク先のフォルダやファイルを開き、そのREADMEやガイドに従ってください。 |
+| リソースとアイコン（assets/） | [`assets/`](assets/) | リンク先のフォルダやファイルを開き、そのREADMEやガイドに従ってください。 |
+| `build.sh` | [`build.sh`](build.sh) | リンク先のフォルダやファイルを開き、そのREADMEやガイドに従ってください。 |
+| ドキュメント（docs/） | [`docs/`](docs/) | リンク先のフォルダやファイルを開き、そのREADMEやガイドに従ってください。 |
+| 書籍カタログ | [`res/`](res/) | リンク先のフォルダやファイルを開き、そのREADMEやガイドに従ってください。 |
+| ソースコード | [`src/`](src/) | リンク先のフォルダやファイルを開き、そのREADMEやガイドに従ってください。 |
+
+### 実際の形態・プラットフォーム・バージョン
+
+| 形態／プラットフォーム | どこにあるか | 正直な注記 |
+|---|---|---|
+| Android (Java puro, sin Gradle) | [src/](src/) | このREADMEの上のセクションに手順の詳細があります。 |
+| Compilar con build.sh | [build.sh](build.sh) | このREADMEの上のセクションに手順の詳細があります。 |
+
+著者：**Lucas Mateo Tabares Franco** · ライセンス MIT · リポジトリ：[`iglm/biblioteca-lucas-mateo`](https://github.com/iglm/biblioteca-lucas-mateo)
+
 <!-- donaciones-lucas-mateo -->
 ## このプロジェクトを支援する
 

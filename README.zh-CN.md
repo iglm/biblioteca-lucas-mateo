@@ -49,6 +49,49 @@ export KS_PASS='tu-clave' KEY_PASS='tu-clave'
 
 Lucas Mateo Tabares Franco。MIT 许可证。
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ 仓库可视化地图
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![Top language](https://img.shields.io/github/languages/top/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+这张地图只总结仓库今天真实包含的内容：树中 44 个文件、主要语言 Java、许可证 MIT。上方徽章是 GitHub 动态徽章（最后提交、大小和语言），不是手写数字；仓库变化时徽章会自动变化。
+
+### 架构与流程一览
+
+```mermaid
+flowchart LR
+  U["用户"]
+  CA["图书目录"]
+  S["搜索与详情页"]
+  Q["任务队列（带日期快照）"]
+  A["带证据的回答"]
+  U --> S
+  S --> CA
+  CA --> A
+  U --> Q
+```
+
+| 你想找什么 | 在哪里 | 如何使用／进入 |
+|---|---|---|
+| `AndroidManifest.xml` | [`AndroidManifest.xml`](AndroidManifest.xml) | 打开链接的文件夹或文件，并按其 README 或指南操作。 |
+| 资源与图标（assets/） | [`assets/`](assets/) | 打开链接的文件夹或文件，并按其 README 或指南操作。 |
+| `build.sh` | [`build.sh`](build.sh) | 打开链接的文件夹或文件，并按其 README 或指南操作。 |
+| 文档（docs/） | [`docs/`](docs/) | 打开链接的文件夹或文件，并按其 README 或指南操作。 |
+| 图书目录 | [`res/`](res/) | 打开链接的文件夹或文件，并按其 README 或指南操作。 |
+| 源代码 | [`src/`](src/) | 打开链接的文件夹或文件，并按其 README 或指南操作。 |
+
+### 真实的形态、平台与版本
+
+| 形态／平台 | 在哪里 | 诚实说明 |
+|---|---|---|
+| Android (Java puro, sin Gradle) | [src/](src/) | 本 README 上方章节有逐步详情。 |
+| Compilar con build.sh | [build.sh](build.sh) | 本 README 上方章节有逐步详情。 |
+
+作者：**Lucas Mateo Tabares Franco** · 许可证 MIT · 仓库：[`iglm/biblioteca-lucas-mateo`](https://github.com/iglm/biblioteca-lucas-mateo)
+
 <!-- donaciones-lucas-mateo -->
 ## 支持这个项目
 

@@ -49,6 +49,49 @@ Dieses öffentliche Repo enthält weder den echten Schnappschuss der Warteschlan
 
 Lucas Mateo Tabares Franco. MIT-Lizenz.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Visuelle Karte des Repositorys
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![Top language](https://img.shields.io/github/languages/top/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+Diese Karte fasst nur zusammen, was das Repository heute wirklich enthält: 44 Dateien im Baum, Hauptsprache Java und Lizenz MIT. Die Badges oben sind dynamische GitHub-Badges (letzter Commit, Größe und Sprache), keine handgeschriebenen Zahlen; ändert sich das Repo, ändert sich das Badge von selbst.
+
+### Architektur und Ablauf auf einen Blick
+
+```mermaid
+flowchart LR
+  U["Benutzer"]
+  CA["Bücherkatalog"]
+  S["Suche und Detailansicht"]
+  Q["Missionswarteschlange (datierte Momentaufnahme)"]
+  A["Antwort mit Belegen"]
+  U --> S
+  S --> CA
+  CA --> A
+  U --> Q
+```
+
+| Was du suchst | Wo es ist | Wie man es nutzt / hineinkommt |
+|---|---|---|
+| `AndroidManifest.xml` | [`AndroidManifest.xml`](AndroidManifest.xml) | Öffne den verlinkten Ordner oder die Datei und folge der eigenen README oder Anleitung. |
+| Ressourcen und Icons (assets/) | [`assets/`](assets/) | Öffne den verlinkten Ordner oder die Datei und folge der eigenen README oder Anleitung. |
+| `build.sh` | [`build.sh`](build.sh) | Öffne den verlinkten Ordner oder die Datei und folge der eigenen README oder Anleitung. |
+| Dokumentation (docs/) | [`docs/`](docs/) | Öffne den verlinkten Ordner oder die Datei und folge der eigenen README oder Anleitung. |
+| Bücherkatalog | [`res/`](res/) | Öffne den verlinkten Ordner oder die Datei und folge der eigenen README oder Anleitung. |
+| Quellcode | [`src/`](src/) | Öffne den verlinkten Ordner oder die Datei und folge der eigenen README oder Anleitung. |
+
+### Echte Formen, Plattformen und Versionen
+
+| Form / Plattform | Wo es ist | Ehrliche Notiz |
+|---|---|---|
+| Android (Java puro, sin Gradle) | [src/](src/) | Schritt-für-Schritt-Details in den Abschnitten oben in dieser README. |
+| Compilar con build.sh | [build.sh](build.sh) | Schritt-für-Schritt-Details in den Abschnitten oben in dieser README. |
+
+Autor: **Lucas Mateo Tabares Franco** · Lizenz MIT · Repository: [`iglm/biblioteca-lucas-mateo`](https://github.com/iglm/biblioteca-lucas-mateo)
+
 <!-- donaciones-lucas-mateo -->
 ## Dieses Projekt unterstützen
 

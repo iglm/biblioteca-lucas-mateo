@@ -49,6 +49,49 @@ export KS_PASS='tu-clave' KEY_PASS='tu-clave'
 
 Lucas Mateo Tabares Franco. MIT 라이선스.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ 저장소 비주얼 맵
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![Top language](https://img.shields.io/github/languages/top/iglm/biblioteca-lucas-mateo?style=flat-square)](https://github.com/iglm/biblioteca-lucas-mateo) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+이 맵은 저장소가 오늘 실제로 담고 있는 것만 요약합니다: 트리의 파일 44개, 주 언어 Java, 라이선스 MIT. 위 배지는 손으로 쓴 숫자가 아니라 GitHub 동적 배지(마지막 커밋, 크기, 언어)이며, 저장소가 바뀌면 배지도 자동으로 바뀝니다.
+
+### 아키텍처와 흐름 한눈에 보기
+
+```mermaid
+flowchart LR
+  U["사용자"]
+  CA["도서 카탈로그"]
+  S["검색과 상세 화면"]
+  Q["미션 대기열(날짜 스냅샷)"]
+  A["증거 있는 답변"]
+  U --> S
+  S --> CA
+  CA --> A
+  U --> Q
+```
+
+| 찾는 것 | 어디에 있는지 | 사용법/들어가는 법 |
+|---|---|---|
+| `AndroidManifest.xml` | [`AndroidManifest.xml`](AndroidManifest.xml) | 링크된 폴더나 파일을 열고 그 README나 가이드를 따르세요. |
+| 리소스와 아이콘(assets/) | [`assets/`](assets/) | 링크된 폴더나 파일을 열고 그 README나 가이드를 따르세요. |
+| `build.sh` | [`build.sh`](build.sh) | 링크된 폴더나 파일을 열고 그 README나 가이드를 따르세요. |
+| 문서(docs/) | [`docs/`](docs/) | 링크된 폴더나 파일을 열고 그 README나 가이드를 따르세요. |
+| 도서 카탈로그 | [`res/`](res/) | 링크된 폴더나 파일을 열고 그 README나 가이드를 따르세요. |
+| 소스 코드 | [`src/`](src/) | 링크된 폴더나 파일을 열고 그 README나 가이드를 따르세요. |
+
+### 실제 형태, 플랫폼, 버전
+
+| 형태/플랫폼 | 어디에 있는지 | 솔직한 메모 |
+|---|---|---|
+| Android (Java puro, sin Gradle) | [src/](src/) | 이 README 위쪽 섹션에 단계별 설명이 있습니다. |
+| Compilar con build.sh | [build.sh](build.sh) | 이 README 위쪽 섹션에 단계별 설명이 있습니다. |
+
+저자: **Lucas Mateo Tabares Franco** · 라이선스 MIT · 저장소: [`iglm/biblioteca-lucas-mateo`](https://github.com/iglm/biblioteca-lucas-mateo)
+
 <!-- donaciones-lucas-mateo -->
 ## 이 프로젝트 후원하기
 
